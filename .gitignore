@@ -1,0 +1,18 @@
+# File konfigurasi lingkungan yang berisi informasi sensitif
+.env
+
+# Folder cache Python yang dibuat secara otomatis
+__pycache__/
+
+# File hasil kompilasi Python (.pyc, .pyo, dan .pyd)
+*.py[cod]
+
+# Folder virtual environment untuk lingkungan Python project
+.venv/
+venv/
+
+# Folder konfigurasi lokal Visual Studio Code
+.vscode/
+
+# Folder cache hasil pengujian menggunakan pytest
+.pytest_cache/
