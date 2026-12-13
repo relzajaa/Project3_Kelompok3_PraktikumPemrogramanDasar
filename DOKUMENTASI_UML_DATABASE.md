@@ -191,7 +191,7 @@ Karena itu, foto UML menjelaskan rancangan kelas asal, sedangkan tabel dan relas
 
 ## 10. File terkait
 
-- Foto diagram kelas: `dokumen/Diagram UML Final.png`
+- Foto diagram kelas: `dokumentasi/Diagram UML Final.png`
 - Skema database: `database/schema.sql`
 - Konfigurasi dan utilitas koneksi: `Sistem_Peminjaman_Lab/database.py`
 - Petunjuk pemasangan dan penggunaan: `README.md`
