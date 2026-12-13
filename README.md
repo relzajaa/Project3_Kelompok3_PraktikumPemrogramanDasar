@@ -209,7 +209,7 @@ File dan folder berikut merupakan bagian dari source project dan dokumentasi yan
 
 - Seluruh file `.py` di root dan `Sistem_Peminjaman_Lab/`.
 - `database/schema.sql`.
-- `dokumen/Diagram UML Final.png`.
+- `dokumentasi/Diagram UML Final.png`.
 - `README.md` dan `DOKUMENTASI_UML_DATABASE.md`.
 - `requirements.txt` dan `.gitignore`.
 
@@ -237,4 +237,8 @@ Masukkan password MySQL ketika diminta. Simpan file backup di lokasi aman dan ja
 
 ---
 
-**Kelompok 3 — Sistem Peminjaman Peralatan Laboratorium**
+<div align="center">
+
+**Sistem Peminjaman Peralatan Laboratorium — Created by Kelompok 3**
+
+</div>
